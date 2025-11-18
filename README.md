@@ -64,12 +64,6 @@ Available Slots to your ThingSpeak Channel using API keys.
 
 This helps you view parking data on your mobile or PC in real time.
 
-⦁	Code Structure
-
-SMART_PARKING_ARDUINO/
-│── SMART_PARKING_ARDUINO.ino   → Core parking logic
-│── NODE_MCU.ino                → WiFi + ThingSpeak communication
-
 
 ⦁	How to Run This Project
 
@@ -109,3 +103,4 @@ SMART_PARKING_ARDUINO/
 ⦁	License
 
 This project is free to use for learning and educational purposes.
+
