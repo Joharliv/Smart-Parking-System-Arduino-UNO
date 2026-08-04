@@ -10,6 +10,8 @@
 
 <img src="https://img.shields.io/badge/ESP8266-NodeMCU-blue?style=for-the-badge"/>
 
+<img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white"/>
+
 <img src="https://img.shields.io/badge/ThingSpeak-FF6F00?style=for-the-badge"/>
 
 <img src="https://img.shields.io/badge/IoT-Enabled-success?style=for-the-badge"/>
